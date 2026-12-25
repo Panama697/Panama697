@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey, I'm Panama697 🍵
 
-<!--
-**Panama697/Panama697** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher · C
 
-Here are some ideas to get you started:
+> Hi, I'm a technical writer. Conversational Vietnamese. Writes C++. Into surfing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Away from the keyboard
+
+- Enjoys rock climbing
+- Usually outside when the weather cooperates
+
+### Things I build with
+
+- `Python & PyTorch`
+- `C#`
+- `Java & Kotlin`
+- `Go & Docker`
+- `Rust`
+- `Java`
+- `TypeScript & React`
+
+### These days
+
+- 📚 Learning C# and C#
+- 🧪 Exploring type systems
+- 🔨 Building a parser for an obscure format
+
+### Interests
+
+- Linux
+- debugging
